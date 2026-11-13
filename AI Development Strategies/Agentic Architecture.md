@@ -89,3 +89,5 @@ An event, such as a new issue or failed build, starts a bounded workflow. The ev
 - [[Skills]] - Package reusable instructions and workflows
 - [[Single and Multi Thread Workflows]] - Choose sequential or parallel execution
 - [[Error Handling]] - Handle failures in tools and workflows
+- [[Harnessing]] - The scaffolding around the model
+- [[Workflows]] - Fixed alternatives to dynamic agent loops

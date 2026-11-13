@@ -94,3 +94,4 @@ Durable state can live in a repository issue, pull request, test report, or task
 - [[Single and Multi Thread Workflows]] - Sequential and parallel execution choices
 - [[Skills]] - Reusable capabilities for agents
 - [[GitHub Repo and Issues as a Memory source]] - Durable task state
+- [[Repos Dissected Overview]] - Real subagent roles (builder, red-team, surveyor, historian)

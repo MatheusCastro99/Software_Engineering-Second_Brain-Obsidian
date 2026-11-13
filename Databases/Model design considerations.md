@@ -161,3 +161,4 @@ Model the schema around real access patterns and mixing concerns intentionally.
 - [[Relationships Design]] - How entities connect
 - [[Relational vs non-Relational DBs]] - Choose the right data model class
 - [[File IO]] - Data persistence outside the database layer
+- [[BabyBuddyHelper]] - EF Core model with table-per-hierarchy, foreign key rules, and unique indexes

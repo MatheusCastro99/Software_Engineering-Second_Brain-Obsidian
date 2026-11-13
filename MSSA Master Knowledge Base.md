@@ -71,6 +71,7 @@ This vault is organized to move from the simplest and most foundational concepts
 - [[MVVM]]
 - [[Clean Code]]
 - [[Feature-oriented]]
+- [[Single Page App]]
 - [[Monolith - Modular Monolith]]
 - [[Microservices Architecture]]
 - [[Git Fundamentals]]
@@ -98,12 +99,21 @@ This vault is organized to move from the simplest and most foundational concepts
 - [[Agentic Architecture]]
 - [[Agents, Sub-Agents, and Multi-Agents Orchestration]]
 - [[Single and Multi Thread Workflows]]
+- [[Harnessing]]
+- [[Deterministic Processes]]
+- [[Workflows]]
 - [[MCP's]]
 - [[Skills]]
 - [[GitHub Repo and Issues as a Memory source]]
 - [[Making use of GitHub]]
 - [[Popular Tools and Solutions]]
 - [[Popular Open-Source Repo solutions]]
+- [[Repos Dissected Overview]]
+- [[HarnessEngineering101]]
+- [[ProdHarnessConfig]]
+- [[Bruno Agent Pipeline]]
+- [[BabyBuddyHelper]]
+- [[InvoiceMe]]
 
 > Recommended sequence: begin with core programming, then data structures, then systems and data, then software design and production delivery, and finish with AI and agentic workflows.
 
@@ -218,12 +228,21 @@ This vault is organized to move from the simplest and most foundational concepts
 | [[Agentic Architecture]] | Autonomous task orchestration | Multi-step AI workflows |
 | [[Agents, Sub-Agents, and Multi-Agents Orchestration]] | Distributing work across agents | Large or parallel tasks |
 | [[Single and Multi Thread Workflows]] | Sequential vs parallel AI work | Structuring agent sessions |
+| [[Harnessing]] | Tools, context, and checks around a model | Making agents dependable |
+| [[Deterministic Processes]] | Code-controlled, repeatable steps | Verifying probabilistic output |
+| [[Workflows]] | Predefined multi-step AI pipelines | Repeatable, bounded tasks |
 | [[MCP's]] | Tool and context integration | Connecting models to tools |
 | [[Skills]] | Reusable agent capabilities | Repeatable workflows |
 | [[GitHub Repo and Issues as a Memory source]] | Durable project memory | Long-running AI work |
 | [[Making use of GitHub]] | GitHub as an AI collaboration surface | Issues, PRs, reviews |
 | [[Popular Tools and Solutions]] | AI tooling landscape | Choosing tools |
 | [[Popular Open-Source Repo solutions]] | Community reference implementations | Reusing proven patterns |
+| [[Repos Dissected Overview]] | Map of five real repos: harness and applications | Choosing which example to study |
+| [[HarnessEngineering101]] | Method: context, ADRs, red-team, 12 stages | Writing down how an agent should work |
+| [[ProdHarnessConfig]] | Hooks, scripts, gates, priced runs | Enforcing and measuring a harness |
+| [[Bruno Agent Pipeline]] | Remote sandboxed agent dispatch | Safe, reachable agent execution |
+| [[BabyBuddyHelper]] | .NET MAUI app, cache services, EF Core, AI companion | Seeing layered architecture and tests in a real app |
+| [[InvoiceMe]] | MERN app, integer-cent money, error middleware | Seeing a validated, tested REST API in a real app |
 
 ### Databases & APIs
 | Topic | Focus | Typical Use |
@@ -249,6 +268,7 @@ This vault is organized to move from the simplest and most foundational concepts
 | [[MVVM]] | Desktop/mobile presentation | MAUI and WPF apps with data binding |
 | [[Clean Code]] | Application layering | Long-lived apps with real business rules |
 | [[Feature-oriented]] | Code organization | Many features, several developers |
+| [[Single Page App]] | Front-end delivery | Highly interactive, app-like web UIs |
 | [[Monolith - Modular Monolith]] | Deployment | Starting point for most apps |
 | [[Microservices Architecture]] | Deployment | Independent teams and scaling needs |
 

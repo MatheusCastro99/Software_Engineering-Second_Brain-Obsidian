@@ -87,3 +87,4 @@ The integration step should resolve conflicts, verify assumptions, and run the a
 - [[Agents, Sub-Agents, and Multi-Agents Orchestration]] - Delegation patterns
 - [[GitHub Repo and Issues as a Memory source]] - Durable coordination state
 - [[Error Handling]] - Recover from failed workflow steps
+- [[Workflows]] - Chaining, routing, and evaluator patterns

@@ -32,6 +32,7 @@
 - [[MVVM]] - Model-View-ViewModel with data binding for MAUI/WPF
 - [[Clean Code]] - Clean Architecture layers and the dependency rule
 - [[Feature-oriented]] - Organizing code by business feature instead of technical layer
+- [[Single Page App]] - One page loaded once, with client-side routing and a JSON API
 
 ## Systems Thinking
 - [[DevOps]] - Bridging software delivery and operations
@@ -45,4 +46,4 @@
 - [[Production Development Master Index]] - Shipping and operating software in real environments
 - [[SOLID Principles]] - Designing maintainable system boundaries
 
-*Last updated: 2026-09-22*
+*Last updated: 2026-11-13*

@@ -85,3 +85,5 @@ Create a skill after a pattern has proved reusable. A skill that tries to cover 
 - [[MCP's]] - Skills can guide the use of MCP tools
 - [[Agents, Sub-Agents, and Multi-Agents Orchestration]] - Assign skills to specialists
 - [[Error Handling]] - Define recovery and escalation behavior
+- [[Harnessing]] - Skills are guides loaded into a harness
+- [[HarnessEngineering101]] - Skills (guardrails-review, onboarding) as part of a full harness

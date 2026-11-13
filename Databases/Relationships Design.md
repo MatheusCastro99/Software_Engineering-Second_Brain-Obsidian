@@ -166,3 +166,4 @@ This is especially common in ecommerce applications.
 - [[Model design considerations]] - Design a schema for integrity and scalability
 - [[Relational vs non-Relational DBs]] - Choose a database model
 - [[REST API]] - APIs often expose related records as nested or referenced data
+- [[BabyBuddyHelper]] - Referential integrity enforced by the database (SET NULL, CASCADE)

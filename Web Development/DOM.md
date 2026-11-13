@@ -93,3 +93,4 @@ The browser DOM is the actual document interface. Some UI libraries maintain a v
 - [[REST API]] - Retrieve or submit data from the browser
 - [[Error Handling]] - Handle failed client-side operations
 - [[Popular Stacks and Frameworks]] - Libraries that manage UI updates
+- [[Single Page App]] - Apps that update the DOM without full page loads

@@ -66,6 +66,7 @@
 - [MVVM](Architecture%20Conventions%20and%20Templates/MVVM.md)
 - [Clean Code](Architecture%20Conventions%20and%20Templates/Clean%20Code.md)
 - [Feature-oriented](Architecture%20Conventions%20and%20Templates/Feature-oriented.md)
+- [Single Page App](Architecture%20Conventions%20and%20Templates/Single%20Page%20App.md)
 - [Monolith - Modular Monolith](Architecture%20Conventions%20and%20Templates/Monolith%20-%20Modular%20Monolith.md)
 - [Microservices Architecture](Architecture%20Conventions%20and%20Templates/Microservices%20Architecture.md)
 
@@ -97,12 +98,23 @@
 - [Agentic Architecture](AI%20Development%20Strategies/Agentic%20Architecture.md)
 - [Agents, Sub-Agents, and Multi-Agents Orchestration](AI%20Development%20Strategies/Agents%2C%20Sub-Agents%2C%20and%20Multi-Agents%20Orchestration.md)
 - [Single and Multi Thread Workflows](AI%20Development%20Strategies/Single%20and%20Multi%20Thread%20Workflows.md)
+- [Harnessing](AI%20Development%20Strategies/Harnessing.md)
+- [Deterministic Processes](AI%20Development%20Strategies/Deterministic%20Processes.md)
+- [Workflows](AI%20Development%20Strategies/Workflows.md)
 - [MCP's](AI%20Development%20Strategies/MCP's.md)
 - [Skills](AI%20Development%20Strategies/Skills.md)
 - [GitHub Repo and Issues as a Memory source](AI%20Development%20Strategies/GitHub%20Repo%20and%20Issues%20as%20a%20Memory%20source.md)
 - [Making use of GitHub](AI%20Development%20Strategies/Making%20use%20of%20GitHub.md)
 - [Popular Tools and Solutions](AI%20Development%20Strategies/Popular%20Tools%20and%20Solutions.md)
 - [Popular Open-Source Repo solutions](AI%20Development%20Strategies/Popular%20Open-Source%20Repo%20solutions.md)
+
+### Repos Dissected
+- [Repos Dissected Overview](Repos_Dissected/Repos%20Dissected%20Overview.md)
+- [HarnessEngineering101](Repos_Dissected/HarnessEngineering101.md)
+- [ProdHarnessConfig](Repos_Dissected/ProdHarnessConfig.md)
+- [Bruno Agent Pipeline](Repos_Dissected/Bruno%20Agent%20Pipeline.md)
+- [BabyBuddyHelper](Repos_Dissected/BabyBuddyHelper.md)
+- [InvoiceMe](Repos_Dissected/InvoiceMe.md)
 
 ### Tools and Interfaces
 - [Git Fundamentals](Git%20and%20GitHub/Git%20Fundamentals.md)
@@ -152,12 +164,13 @@ Notes marked *(stub)* hold only a title and short description; they are placehol
 ├── Databases/                          # 5 notes
 ├── Web Development/                    # 7 notes
 ├── Software Engineering/               # 3 notes
-├── Architecture Conventions and Templates/  # 7 notes
+├── Architecture Conventions and Templates/  # 8 notes
 ├── Development Lifecycle/              # 7 notes
 ├── Shipping Solutions/                 # Azure, Kubernetes
 │   └── Docker/                         # 3 notes
 ├── AI Fundamentals/                    # 6 notes
-├── AI Development Strategies/          # 9 notes
+├── AI Development Strategies/          # 12 notes
+├── Repos_Dissected/                    # 6 notes (three harness repos and two applications)
 ├── Git and GitHub/                     # 1 note
 ├── File Handling/                      # 1 note
 └── UI Development/                     # 1 note

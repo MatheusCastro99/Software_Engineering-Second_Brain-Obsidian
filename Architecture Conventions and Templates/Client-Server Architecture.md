@@ -92,3 +92,4 @@ Rules that protect data, like validation, authorization, and pricing, must alway
 - [[MVC]] - A common pattern on the server side
 - [[Microservices Architecture]] - Splits the server side into many services
 - [[Monolith - Modular Monolith]] - A single server-side application
+- [[Single Page App]] - A thick browser client over a JSON API

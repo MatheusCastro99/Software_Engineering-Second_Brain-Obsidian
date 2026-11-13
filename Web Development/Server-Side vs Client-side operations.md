@@ -91,3 +91,4 @@ Moving work to the client can reduce server computation but increases JavaScript
 - [[Popular Stacks and Frameworks]] - Technologies that implement each side
 - [[Error Handling]] - Handle failures across the boundary
 - [[Client-Server Architecture]] - The architecture behind the client/server split
+- [[Single Page App]] - An architecture that moves most UI logic to the client

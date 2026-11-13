@@ -72,3 +72,4 @@ Think of a language model as a probabilistic pattern generator operating over ve
 - [[Temperature and Verbosity]] - How generation choices affect output
 - [[Prompt Engineering Basics]] - Supply useful context and constraints
 - [[Agentic Architecture]] - Use model output inside a controlled system
+- [[Deterministic Processes]] - Wrap variable model output in repeatable code
